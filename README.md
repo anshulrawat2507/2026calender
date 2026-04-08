@@ -2,6 +2,10 @@
 
 A React-based wall calendar interface with month themes, date-range selection, and date-wise note tracking.
 
+## Live Demo
+
+Public URL: https://2026calender.vercel.app/
+
 ## Features
 
 - Interactive monthly wall-calendar layout
